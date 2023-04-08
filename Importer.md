@@ -3,11 +3,11 @@ Welcome to the IFRS17CalculationEnginePython wiki!
 flowchart LR
     _DefineFormatAocConfiguration
     _DefineFormatDataNode --> UploadDataNodesToWorkspaceAsync --> GetArgsFromMainAsync
-    _DefineFormatDataNode --> UploadDataNodesToWorkspaceAsync --> ParsingStorage
+    UploadDataNodesToWorkspaceAsync --> ParsingStorage
     _DefineFormatDataNodeState --> UploadDataNodeStateToWorkspaceAsync --> GetArgsFromMainAsync
-    _DefineFormatDataNodeState --> UploadDataNodeStateToWorkspaceAsync --> ParsingStorage
+    UploadDataNodeStateToWorkspaceAsync --> ParsingStorage
     _DefineFormatDataNodeParameter --> UploadDataNodeParameterToWorkspaceAsync --> GetArgsFromMainAsync
-    _DefineFormatDataNodeParameter --> UploadDataNodeParameterToWorkspaceAsync --> ParsingStorage
+    UploadDataNodeParameterToWorkspaceAsync --> ParsingStorage
     _DefineFormatOpening --> GetArgsFromMainAsync
     _DefineFormatOpening --> ParseSimpleValueToWorkspaceAsync --> ParsingStorage
     _DefineFormatOpening --> ImportStorage
